@@ -1,0 +1,52 @@
+﻿/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  background: #faf8f5;
+  font-family: Georgia, serif;
+  color: #2d2418;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c8a96e55; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #c8a96eaa; }
+
+/* Suppress focus outline on inputs/textareas (styled individually) */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+/* Print */
+@media print {
+  body { background: #fff; }
+}
